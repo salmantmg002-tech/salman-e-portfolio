@@ -1,0 +1,28 @@
+<svg width="600" height="420" viewBox="0 0 600 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Full stack development illustration">
+  <rect width="600" height="420" rx="36" fill="#0f111a" />
+  <rect x="40" y="50" width="520" height="90" rx="28" fill="#111827" stroke="#00f2fe" stroke-width="4" />
+  <text x="72" y="80" fill="#f8fafc" font-family="Inter, sans-serif" font-size="24" font-weight="700">Full Stack Development</text>
+  <text x="72" y="105" fill="#94a3b8" font-family="Inter, sans-serif" font-size="14">Frontend + Backend + Database Architecture</text>
+  <g>
+    <rect x="50" y="160" width="140" height="120" rx="12" fill="#111827" stroke="#00f2fe" stroke-width="3" />
+    <text x="120" y="190" fill="#f8fafc" font-family="Inter, sans-serif" font-size="14" font-weight="700" text-anchor="middle">Frontend</text>
+    <text x="120" y="210" fill="#94a3b8" font-family="Inter, sans-serif" font-size="12" text-anchor="middle">HTML/CSS/JS</text>
+  </g>
+  <g>
+    <rect x="230" y="160" width="140" height="120" rx="12" fill="#111827" stroke="#4facfe" stroke-width="3" />
+    <text x="300" y="190" fill="#f8fafc" font-family="Inter, sans-serif" font-size="14" font-weight="700" text-anchor="middle">Backend</text>
+    <text x="300" y="210" fill="#94a3b8" font-family="Inter, sans-serif" font-size="12" text-anchor="middle">Node/APIs</text>
+  </g>
+  <g>
+    <rect x="410" y="160" width="140" height="120" rx="12" fill="#111827" stroke="#9d4edd" stroke-width="3" />
+    <text x="480" y="190" fill="#f8fafc" font-family="Inter, sans-serif" font-size="14" font-weight="700" text-anchor="middle">Database</text>
+    <text x="480" y="210" fill="#94a3b8" font-family="Inter, sans-serif" font-size="12" text-anchor="middle">SQL/Storage</text>
+  </g>
+  <path d="M190 220 L230 220" stroke="#00f2fe" stroke-width="2" marker-end="url(#arrowhead)" />
+  <path d="M370 220 L410 220" stroke="#4facfe" stroke-width="2" marker-end="url(#arrowhead)" />
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <polygon points="0 0, 10 3, 0 6" fill="#00f2fe" />
+    </marker>
+  </defs>
+</svg>

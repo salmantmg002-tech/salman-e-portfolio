@@ -1,0 +1,14 @@
+<svg width="600" height="420" viewBox="0 0 600 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="HTML section illustration">
+  <rect width="600" height="420" rx="36" fill="#0f111a" />
+  <rect x="34" y="40" width="532" height="140" rx="28" fill="#111827" stroke="#00f2fe" stroke-width="4" />
+  <rect x="60" y="76" width="180" height="28" rx="14" fill="#1e293b" />
+  <rect x="60" y="116" width="120" height="16" rx="8" fill="#1e293b" />
+  <rect x="60" y="150" width="460" height="18" rx="9" fill="#111827" />
+  <rect x="60" y="184" width="460" height="18" rx="9" fill="#111827" />
+  <rect x="60" y="218" width="460" height="18" rx="9" fill="#111827" />
+  <path d="M88 104h56M88 124h108" stroke="#00f2fe" stroke-width="4" stroke-linecap="round" />
+  <path d="M94 240h38M94 272h38" stroke="#9d4edd" stroke-width="6" stroke-linecap="round" />
+  <path d="M380 220h102v36H380z" fill="#161b2c" stroke="#9d4edd" stroke-width="3" />
+  <text x="320" y="60" fill="#f8fafc" font-family="Inter, sans-serif" font-size="24" font-weight="700">HTML5</text>
+  <text x="320" y="88" fill="#94a3b8" font-family="Inter, sans-serif" font-size="16">Semantic Structure</text>
+</svg>

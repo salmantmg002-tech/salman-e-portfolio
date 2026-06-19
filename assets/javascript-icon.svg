@@ -1,0 +1,26 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="jsGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f7df1e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#fcc419;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background circle -->
+  <circle cx="100" cy="100" r="95" fill="url(#jsGradient)" opacity="0.1" stroke="url(#jsGradient)" stroke-width="2"/>
+  
+  <!-- Main JS badge shape -->
+  <rect x="40" y="40" width="120" height="120" rx="15" fill="url(#jsGradient)" opacity="0.2" stroke="url(#jsGradient)" stroke-width="2"/>
+  
+  <!-- Curly braces { -->
+  <path d="M 60 80 Q 70 70 70 90 Q 70 100 60 100 Q 70 100 70 110 Q 70 130 60 120" fill="none" stroke="#f7df1e" stroke-width="3" stroke-linecap="round"/>
+  
+  <!-- Code blocks representation -->
+  <rect x="80" y="75" width="50" height="8" rx="2" fill="#f7df1e" opacity="0.8"/>
+  <rect x="80" y="88" width="40" height="8" rx="2" fill="#f7df1e" opacity="0.6"/>
+  <rect x="80" y="101" width="50" height="8" rx="2" fill="#f7df1e" opacity="0.8"/>
+  <rect x="80" y="114" width="35" height="8" rx="2" fill="#f7df1e" opacity="0.6"/>
+  
+  <!-- Closing brace } -->
+  <path d="M 140 80 Q 130 70 130 90 Q 130 100 140 100 Q 130 100 130 110 Q 130 130 140 120" fill="none" stroke="#f7df1e" stroke-width="3" stroke-linecap="round"/>
+</svg>

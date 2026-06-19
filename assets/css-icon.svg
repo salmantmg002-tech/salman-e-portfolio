@@ -1,0 +1,48 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cssGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#264bde;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#00a8e8;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <circle cx="100" cy="100" r="95" fill="url(#cssGradient)" opacity="0.1" stroke="url(#cssGradient)" stroke-width="2"/>
+  
+  <!-- CSS bracket structure -->
+  <g stroke="url(#cssGradient)" stroke-width="2.5" fill="none" stroke-linecap="round">
+    <!-- Opening curly brace -->
+    <path d="M 50 80 L 65 80 L 65 100 L 50 100 L 65 100 L 65 120 L 50 120"/>
+  </g>
+  
+  <!-- CSS properties indicators -->
+  <g fill="url(#cssGradient)" opacity="0.8">
+    <!-- Property: color -->
+    <rect x="80" y="75" width="60" height="6" rx="2"/>
+    <!-- Value colon -->
+    <circle cx="75" cy="78" r="1.5"/>
+  </g>
+  
+  <!-- Property 2: font -->
+  <g fill="url(#cssGradient)" opacity="0.6">
+    <rect x="80" y="90" width="45" height="6" rx="2"/>
+    <circle cx="75" cy="93" r="1.5"/>
+  </g>
+  
+  <!-- Property 3: layout -->
+  <g fill="url(#cssGradient)" opacity="0.8">
+    <rect x="80" y="105" width="55" height="6" rx="2"/>
+    <circle cx="75" cy="108" r="1.5"/>
+  </g>
+  
+  <!-- Property 4: transform -->
+  <g fill="url(#cssGradient)" opacity="0.6">
+    <rect x="80" y="120" width="50" height="6" rx="2"/>
+    <circle cx="75" cy="123" r="1.5"/>
+  </g>
+  
+  <!-- Closing brace -->
+  <g stroke="url(#cssGradient)" stroke-width="2.5" fill="none" stroke-linecap="round">
+    <path d="M 150 80 L 135 80 L 135 100 L 150 100 L 135 100 L 135 120 L 150 120"/>
+  </g>
+</svg>

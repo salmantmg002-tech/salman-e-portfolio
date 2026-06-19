@@ -1,0 +1,37 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="stackGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00f2fe;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#4facfe;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#9d4edd;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <circle cx="100" cy="100" r="95" fill="url(#stackGradient)" opacity="0.1" stroke="url(#stackGradient)" stroke-width="2"/>
+  
+  <!-- Frontend layer (top) -->
+  <rect x="40" y="50" width="120" height="35" rx="5" fill="url(#stackGradient)" opacity="0.8" stroke="url(#stackGradient)" stroke-width="2"/>
+  <text x="100" y="72" font-size="12" font-weight="bold" fill="white" text-anchor="middle" font-family="Arial">Frontend</text>
+  
+  <!-- Connection line -->
+  <line x1="100" y1="85" x2="100" y2="95" stroke="url(#stackGradient)" stroke-width="2" marker-end="url(#arrowdown)"/>
+  
+  <!-- Backend layer (middle) -->
+  <rect x="40" y="95" width="120" height="35" rx="5" fill="url(#stackGradient)" opacity="0.6" stroke="url(#stackGradient)" stroke-width="2"/>
+  <text x="100" y="117" font-size="12" font-weight="bold" fill="white" text-anchor="middle" font-family="Arial">Backend</text>
+  
+  <!-- Connection line -->
+  <line x1="100" y1="130" x2="100" y2="140" stroke="url(#stackGradient)" stroke-width="2" marker-end="url(#arrowdown)"/>
+  
+  <!-- Database layer (bottom) -->
+  <rect x="40" y="140" width="120" height="35" rx="5" fill="url(#stackGradient)" opacity="0.4" stroke="url(#stackGradient)" stroke-width="2"/>
+  <text x="100" y="162" font-size="12" font-weight="bold" fill="white" text-anchor="middle" font-family="Arial">Database</text>
+  
+  <!-- Arrow marker definition -->
+  <defs>
+    <marker id="arrowdown" markerWidth="10" markerHeight="10" refX="5" refY="5" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10" fill="url(#stackGradient)"/>
+    </marker>
+  </defs>
+</svg>

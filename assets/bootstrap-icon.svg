@@ -1,0 +1,29 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bootstrapGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#7952b3;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#5a1a7f;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <circle cx="100" cy="100" r="95" fill="url(#bootstrapGradient)" opacity="0.1" stroke="url(#bootstrapGradient)" stroke-width="2"/>
+  
+  <!-- Bootstrap "B" logo simplified as grid -->
+  <!-- Main container -->
+  <rect x="45" y="50" width="110" height="100" rx="10" fill="url(#bootstrapGradient)" opacity="0.15" stroke="url(#bootstrapGradient)" stroke-width="2"/>
+  
+  <!-- Grid column 1 -->
+  <rect x="55" y="65" width="25" height="75" rx="3" fill="url(#bootstrapGradient)" opacity="0.8"/>
+  
+  <!-- Grid column 2 -->
+  <rect x="87" y="65" width="25" height="75" rx="3" fill="url(#bootstrapGradient)" opacity="0.5"/>
+  
+  <!-- Grid column 3 -->
+  <rect x="119" y="65" width="25" height="75" rx="3" fill="url(#bootstrapGradient)" opacity="0.8"/>
+  
+  <!-- Row indicators -->
+  <line x1="50" y1="80" x2="150" y2="80" stroke="url(#bootstrapGradient)" stroke-width="1.5" opacity="0.4"/>
+  <line x1="50" y1="100" x2="150" y2="100" stroke="url(#bootstrapGradient)" stroke-width="1.5" opacity="0.4"/>
+  <line x1="50" y1="120" x2="150" y2="120" stroke="url(#bootstrapGradient)" stroke-width="1.5" opacity="0.4"/>
+</svg>

@@ -1,0 +1,22 @@
+<svg width="600" height="420" viewBox="0 0 600 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Full stack development illustration">
+  <defs>
+    <linearGradient id="fsGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00f2fe" />
+      <stop offset="100%" stop-color="#9d4edd" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="420" rx="36" fill="#0f111a" />
+  <rect x="32" y="40" width="536" height="124" rx="22" fill="#111827" stroke="url(#fsGrad)" stroke-width="4" />
+  <rect x="52" y="66" width="220" height="34" rx="12" fill="#111827" />
+  <rect x="52" y="112" width="320" height="18" rx="9" fill="#1e293b" />
+  <rect x="52" y="142" width="160" height="18" rx="9" fill="#1e293b" />
+  <rect x="52" y="186" width="430" height="180" rx="28" fill="#111827" stroke="#233554" stroke-width="3" />
+  <circle cx="158" cy="270" r="56" fill="#161b2c" stroke="#00f2fe" stroke-width="4" />
+  <path d="M124 236h68v68h-68z" fill="#0f111a" />
+  <path d="M124 236h68v68h-68z" stroke="#9d4edd" stroke-width="3" />
+  <rect x="268" y="236" width="214" height="20" rx="10" fill="#1e293b" />
+  <rect x="268" y="268" width="162" height="20" rx="10" fill="#1e293b" />
+  <rect x="268" y="308" width="102" height="20" rx="10" fill="#1e293b" />
+  <text x="300" y="58" fill="#f8fafc" font-family="Inter, sans-serif" font-size="24" font-weight="700">Full Stack</text>
+  <text x="300" y="92" fill="#94a3b8" font-family="Inter, sans-serif" font-size="16">Client + Server + Data</text>
+</svg>

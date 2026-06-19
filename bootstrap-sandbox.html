@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap Sandbox Demonstration</title>
+    <!-- Load Bootstrap 5 CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #0b0c11;
+            color: #f8fafc;
+            font-family: system-ui, -apple-system, sans-serif;
+            padding: 1.5rem;
+        }
+        .demo-box {
+            background-color: #1a1d29;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 8px;
+            padding: 1.25rem;
+            margin-bottom: 1rem;
+        }
+        .grid-visual-col {
+            background-color: rgba(13, 110, 253, 0.15);
+            border: 1px dashed #0d6efd;
+            border-radius: 4px;
+            padding: 0.75rem;
+            text-align: center;
+            font-family: monospace;
+            font-size: 0.85rem;
+            margin-bottom: 0.5rem;
+            color: #0dcaf0;
+        }
+        .nav-tabs .nav-link {
+            color: #94a3b8;
+            border-color: rgba(255, 255, 255, 0.08);
+        }
+        .nav-tabs .nav-link:hover {
+            color: #f8fafc;
+            border-color: rgba(255, 255, 255, 0.15);
+        }
+        .nav-tabs .nav-link.active {
+            background-color: #171a26;
+            color: #00f2fe;
+            border-color: rgba(255, 255, 255, 0.1) rgba(255, 255, 255, 0.1) #171a26;
+        }
+        .tab-content-container {
+            background-color: #171a26;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-top: none;
+            border-radius: 0 0 8px 8px;
+            padding: 2rem;
+            min-height: 400px;
+        }
+        .carousel-item-custom {
+            height: 180px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #11141e;
+            border-radius: 6px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        .text-neon {
+            color: #00f2fe;
+        }
+        .btn-custom-primary {
+            background: linear-gradient(135deg, #0d6efd 0%, #0dcaf0 100%);
+            border: none;
+            color: #ffffff;
+            font-weight: 600;
+        }
+        .btn-custom-primary:hover {
+            opacity: 0.9;
+            color: #ffffff;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container-fluid">
+        
+        <!-- Header -->
+        <div class="row align-items-center mb-4">
+            <div class="col-8">
+                <h3 class="mb-1 text-neon">Bootstrap 5 Component Showcase</h3>
+                <p class="text-secondary mb-0 small">Responsive Grid, Accordion, Modal, Alert, Badges, and Carousel examples</p>
+            </div>
+            <div class="col-4 text-end">
+                <span class="badge bg-primary px-3 py-2">v5.3.0 CDN</span>
+            </div>
+        </div>
+
+        <!-- Section Navigation Tabs -->
+        <ul class="nav nav-tabs" id="bootstrapTabs" role="tablist">
+            <li class="nav-item" role="presentation">
+                <button class="nav-link active" id="grid-tab" data-bs-toggle="tab" data-bs-target="#grid-pane" type="button" role="tab" aria-controls="grid-pane" aria-selected="true">Grid System</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="widgets-tab" data-bs-toggle="tab" data-bs-target="#widgets-pane" type="button" role="tab" aria-controls="widgets-pane" aria-selected="false">Interactive Widgets</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="carousel-tab" data-bs-toggle="tab" data-bs-target="#carousel-pane" type="button" role="tab" aria-controls="carousel-pane" aria-selected="false">Carousel Slider</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="utilities-tab" data-bs-toggle="tab" data-bs-target="#utilities-pane" type="button" role="tab" aria-controls="utilities-pane" aria-selected="false">Utilities Showroom</button>
+            </li>
+        </ul>
+
+        <!-- Tab content panes -->
+        <div class="tab-content tab-content-container" id="bootstrapTabsContent">
+            
+            <!-- GRID SYSTEM PANEL -->
+            <div class="tab-pane fade show active" id="grid-pane" role="tabpanel" aria-labelledby="grid-tab">
+                <h4 class="mb-3">12-Column Responsive Grid</h4>
+                <p class="text-secondary small mb-4">
+                    Resize your window to examine column break actions. The layout shifts from full-width mobile viewports (<code>col-12</code>) to two columns on tablets (<code>col-md-6</code>) and three or four columns on desktops.
+                </p>
+
+                <!-- Row 1: 3 Equal width columns -->
+                <h5 class="mb-2 text-info">Equal Columns (3-Way Split)</h5>
+                <div class="row mb-4">
+                    <div class="col-md-4 col-sm-6 col-12">
+                        <div class="grid-visual-col">.col-md-4 (Col A)</div>
+                    </div>
+                    <div class="col-md-4 col-sm-6 col-12">
+                        <div class="grid-visual-col">.col-md-4 (Col B)</div>
+                    </div>
+                    <div class="col-md-4 col-12">
+                        <div class="grid-visual-col">.col-md-4 (Col C)</div>
+                    </div>
+                </div>
+
+                <!-- Row 2: Unequal widths -->
+                <h5 class="mb-2 text-info">Asymmetric Grid (Main Content & Sidebar)</h5>
+                <div class="row mb-4">
+                    <div class="col-md-8 col-12">
+                        <div class="grid-visual-col bg-opacity-25 bg-primary">.col-md-8 (8/12 width - Main Content)</div>
+                    </div>
+                    <div class="col-md-4 col-12">
+                        <div class="grid-visual-col bg-opacity-25 bg-secondary">.col-md-4 (4/12 width - Sidebar)</div>
+                    </div>
+                </div>
+
+                <!-- Row 3: Grid offsets -->
+                <h5 class="mb-2 text-info">Asymmetrical offset layout</h5>
+                <div class="row">
+                    <div class="col-md-6 offset-md-3 col-sm-10 offset-sm-1 col-12">
+                        <div class="grid-visual-col bg-opacity-25 bg-success text-success border-success">.col-md-6 .offset-md-3 (Centered container)</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- INTERACTIVE WIDGETS PANEL -->
+            <div class="tab-pane fade" id="widgets-pane" role="tabpanel" aria-labelledby="widgets-tab">
+                <div class="row">
+                    <!-- Column A: Accordion -->
+                    <div class="col-md-6 col-12 mb-4 mb-md-0">
+                        <h4 class="mb-3">Accordion Accord</h4>
+                        <div class="accordion accordion-dark" id="bootstrapAccordion">
+                            <div class="accordion-item bg-dark text-white border-secondary">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button bg-dark text-white collapsed border-bottom border-secondary" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
+                                        Component Purpose
+                                    </button>
+                                </h2>
+                                <div id="collapseOne" class="accordion-collapse collapse" data-bs-parent="#bootstrapAccordion">
+                                    <div class="accordion-body text-secondary small">
+                                        This Accordion demonstrates Bootstrap's custom JavaScript controller. Transition classes handle element expansions smoothly without manual JavaScript listeners.
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item bg-dark text-white border-secondary">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button bg-dark text-white collapsed border-bottom border-secondary" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                        Classes Utilized
+                                    </button>
+                                </h2>
+                                <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#bootstrapAccordion">
+                                    <div class="accordion-body text-secondary small">
+                                        This utilizes <code>.accordion</code>, <code>.accordion-item</code>, <code>.accordion-header</code>, <code>.accordion-button</code>, and <code>.accordion-collapse collapse</code> classes.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Column B: Alerts, Badges and Modals -->
+                    <div class="col-md-6 col-12">
+                        <h4 class="mb-3">System Alerts & Badges</h4>
+                        
+                        <!-- Alert triggers -->
+                        <div class="alert alert-info border-info-subtle bg-opacity-10 bg-info text-info d-flex align-items-center mb-3" role="alert">
+                            <div class="small">
+                                <strong>Interactive Note:</strong> Click the button below to launch a working Bootstrap dialog modal overlay.
+                            </div>
+                        </div>
+
+                        <!-- Badge showroom -->
+                        <div class="mb-4">
+                            <span class="badge bg-primary">Primary badge</span>
+                            <span class="badge bg-success">Success Badge</span>
+                            <span class="badge bg-warning text-dark">Warning badge</span>
+                            <span class="badge bg-danger">Danger badge</span>
+                        </div>
+
+                        <!-- Modal trigger button -->
+                        <button type="button" class="btn btn-custom-primary w-100 py-2" data-bs-toggle="modal" data-bs-target="#demoModal">
+                            Launch Dynamic Modal Dialogue
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CAROUSEL SLIDER PANEL -->
+            <div class="tab-pane fade" id="carousel-pane" role="tabpanel" aria-labelledby="carousel-tab">
+                <h4 class="mb-3">Dynamic Carousel Slider</h4>
+                <p class="text-secondary small mb-4">
+                    This slider cycles slides automatically. Click navigation arrows or indicators below to shift views manually.
+                </p>
+
+                <!-- Bootstrap Carousel -->
+                <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel" data-bs-interval="4000">
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                    </div>
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <div class="carousel-item-custom">
+                                <div class="text-center">
+                                    <h5 class="text-info mb-1">Slide 1: Mobile-First Layouts</h5>
+                                    <p class="text-secondary small mb-0">Bootstrap is built with CSS media-queries scaling upwards.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <div class="carousel-item-custom">
+                                <div class="text-center">
+                                    <h5 class="text-warning mb-1">Slide 2: Javascript Integration</h5>
+                                    <p class="text-secondary small mb-0">Widgets require Popper.js and Bootstrap bundle code to run.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <div class="carousel-item-custom">
+                                <div class="text-center">
+                                    <h5 class="text-success mb-1">Slide 3: Utility classes</h5>
+                                    <p class="text-secondary small mb-0">Adjust margins, border width, flex direction in seconds.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- UTILITIES PANEL -->
+            <div class="tab-pane fade" id="utilities-pane" role="tabpanel" aria-labelledby="utilities-tab">
+                <h4 class="mb-3">Utility Helper Showroom</h4>
+                <p class="text-secondary small mb-4">Bootstrap supplies utility classes to apply rapid styling changes without writing custom CSS properties.</p>
+
+                <div class="row g-3">
+                    <div class="col-md-6 col-12">
+                        <div class="bg-primary bg-opacity-10 border border-primary p-3 rounded mb-2">
+                            <span class="fw-bold d-block text-primary small">Spacing & Margins</span>
+                            <code class="text-white small">class="m-3 p-4"</code>
+                            <p class="text-secondary small mb-0 mt-1">Quickly declares outer margins and inner padding sizes (from 0 to 5).</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-12">
+                        <div class="bg-success bg-opacity-10 border border-success p-3 rounded mb-2">
+                            <span class="fw-bold d-block text-success small">Flex Containers</span>
+                            <code class="text-white small">class="d-flex justify-content-between align-items-center"</code>
+                            <p class="text-secondary small mb-0 mt-1">Converts a container node into flexible display structure immediately.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-12">
+                        <div class="bg-warning bg-opacity-10 border border-warning p-3 rounded mb-2">
+                            <span class="fw-bold d-block text-warning small">Borders & Rounded Corners</span>
+                            <code class="text-white small">class="border border-secondary rounded-pill"</code>
+                            <p class="text-secondary small mb-0 mt-1">Sets border width, coloring, and rounded corner shapes rapidly.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-12">
+                        <div class="bg-danger bg-opacity-10 border border-danger p-3 rounded mb-2">
+                            <span class="fw-bold d-block text-danger small">Typography & Alignment</span>
+                            <code class="text-white small">class="text-uppercase text-center fw-bold"</code>
+                            <p class="text-secondary small mb-0 mt-1">Handles text casing, alignment positioning, and thickness classes.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+
+    </div>
+
+    <!-- Dynamic Overlay Modal component -->
+    <div class="modal fade" id="demoModal" tabindex="-1" aria-labelledby="demoModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content bg-dark text-white border-secondary">
+                <div class="modal-header border-secondary">
+                    <h5 class="modal-title text-neon" id="demoModalLabel">Dynamic Dialog Container</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body small text-secondary">
+                    <p>This dialogue is activated via data-attributes: <code>data-bs-toggle="modal" data-bs-target="#demoModal"</code>.</p>
+                    <p class="mb-0">Bootstrap manages backdrop darkening, transition slide-ins, body scrolling locks, and accessibility keyboard focus attributes automatically.</p>
+                </div>
+                <div class="modal-footer border-secondary">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close Dialog</button>
+                    <button type="button" class="btn btn-custom-primary" data-bs-dismiss="modal">Confirm Action</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Load Bootstrap 5 Bundle JS CDN (includes Popper) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
